@@ -159,15 +159,16 @@ Further reading:
 
 | Barrier                                            | In the plan | Success ? |
 | -------------------------------------------------- | ----------- | --------- |
-| Understanding complex/poorly managed code bases    | ✅          |           |
-| Where to start/who to talk to in a project         | ✅          |           |
-| Intimidating as a beginner                         | 〰️          |           |
-| Lack of (or outdated/missing) documentation        |             |           |
+| Understanding complex/poorly managed code bases    | ✅          |    ✅     |
+| Where to start/who to talk to in a project         | ✅          |    ✅     |
+| Intimidating as a beginner                         | 〰️          | I hope so! |
+| Lack of (or outdated/missing) documentation        |             | Learned how to deal |
 | Language barriers                                  |             |           |
-| Gatekeeping/judgement/strong personalities/elitism | 〰️          |           |
-| Hardware limitations                               |             |           |
-| Understanding communication channels               | ✅          |           |
-| Choosing an appropriate issue                      | ✅          |           |
-| Having time to work on OSS                         | ✅          |           |
+| Gatekeeping/judgement/strong personalities/elitism | 〰️          |  I hope so!      |
+| Hardware limitations                               |             | Also software          |
+| Understanding communication channels               | ✅          | ✅          |
+| Choosing an appropriate issue                      | ✅          | Still a challenge          |
+| Having time to work on OSS                         | ✅          | ✅          |
+| Project moves too fast/too slow                    |             | Unforeseen, still a challenge |
 
 </div>
