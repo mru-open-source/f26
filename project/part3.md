@@ -53,8 +53,8 @@ To conduct your "shadow review":
   - Test out the new feature, or try to trigger the bug that is being fixed
   - Does it do what it was supposed to do? If there is a linked issue report, read that to double check.
   - If the project has a test suite, build and run it to ensure it still passes. Should new test cases be added for this change? If so, were they included with the PR?
-  - Read through the code changes (the "diff"). You may need to read additional context to understand it. Is it fairly readable and concise? Does it fit with the style of the existing code? Is there excess complexity or redundancy? 
-  
+  - Read through the code changes (the "diff"). You may need to read additional context to understand it. Is it fairly readable and concise? Does it fit with the style of the existing code? Is there excess complexity or redundancy?
+
 Overall, try to make a decision on whether the change makes sense and can be accepted into the code base.
 
 [^1]: It's okay if the PR gets resolved while you work on this assignment, just try not to read what the actual reviewer writes to avoid getting influenced.
@@ -66,6 +66,9 @@ Now that you've got a sense of what it feels like on the other end of things, yo
 This is likely to be where you spend most of your time. You'll need to reproduce and isolate the issue (if it's a bug), or figure out where to add the new feature in the codebase, then do the actual work of designing and implementing a solution, along with any necessary tests and documentation.
 
 Added November 20th: Please follow through with your contributions. Unlike most coursework, this typically involves some back-and-forth with the reviewer/maintainers, so if they take the time to respond to your submission, please respond accordingly.
+
+> [!IMPORTANT]
+> November 30th update: If you are struggling to find an appropriate open issue due to your project moving too fast, too slow, or simply not having current open issues at a reasonable scale, you may instead choose *any* issue (including solved problems) and work on a solution off line. Make sure to **roll back the codebase** to a commit prior to the accepted solution, and try not to look at the details of how someone else solved it. Then, instead of submitting a PR to the project, write a brief comparison in your report describing how your solution is different from the accepted on.
 
 ## Reporting
 As with [part 2](part2.md), most of the effort should be on doing the work. The report requirement is just communicating to me what you did so that I can give you credit.
@@ -115,4 +118,4 @@ The presentation will be scored with an additional five points on a simplified s
 
 This follows the same logic as parts 1 and 2, where the presentation makes up 20\% of the grade.
 
-In addition, a 10\% bonus (2.5 / 25) will be applied if your PR is accepted and merged by the deadline.
+In addition, a 10\% bonus (2.5 / 25) will be applied if your PR is accepted and merged by ~~the deadline~~ noon on December 22nd. This is the last day of final exams — I will follow up on your PRs before submitting final grades.
