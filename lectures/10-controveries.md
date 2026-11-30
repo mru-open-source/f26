@@ -147,7 +147,9 @@ Further reading:
 - That was a lot, what are your thoughts?
 - Here's a [complete listing](controversy-links.md) of all the links I referenced
 - Next week: your last presentations! Please [sign up here](https://docs.google.com/document/d/1gQdiaNMdTHtaX7RC_DYCWFexdJvYKfg6S53qSnq_lRg/edit?usp=sharing)
-- Wednesday/Thursday I have earmarked as "buffer time", back to Menti
+- Wednesday/Thursday I have earmarked as "buffer time"
+  - Skipped topics: Unit + integration tests, continuing in open source
+  - We can have a discussion/work period, or just cancel
 
 ---
 
