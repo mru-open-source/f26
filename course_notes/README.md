@@ -44,7 +44,7 @@ When you have chosen to (or are assigned to) review a topic, I will give you the
 | Sep 23 | [Evaluating Project Activity](23-09-evaluating-project-activity.md)|
 | Sept 28 | [Navigating Large Codebases](28-09-navigating-large-codebases-with-regex.md) |
 | Oct 19 | [Resolving Conflicts in Git](19-10-resolving-conflicts.md)|
-| Nov 2 | [Continuous Integration and Deployment](02-11-cdci.md)|
+| Nov 2 | [Continuous Integration and Deployment](02-11-cicd.md)|
 | Nov 4 | [Release Cycle](04-11-release-cycle.md) |
 ## Rubric
 
