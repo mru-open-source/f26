@@ -47,6 +47,7 @@ When you have chosen to (or are assigned to) review a topic, I will give you the
 | Oct 19 | [Resolving Conflicts in Git](19-10-resolving-conflicts.md)|
 | Nov 2 | [Continuous Integration and Deployment](02-11-cicd.md)|
 | Nov 4 | [Release Cycle](04-11-release-cycle.md) |
+| Nov 4 | [Containerization](04-11-containerization.md) |
 | Nov 23 | [Unit and Integration Testing](23-11-unit-integration-tests.md) |
 ## Rubric
 
