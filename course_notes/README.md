@@ -43,8 +43,12 @@ When you have chosen to (or are assigned to) review a topic, I will give you the
 | Sept 21 | [Open Source Licensing and Copyright](21-09-copyright.md) |
 | Sep 23 | [Evaluating Project Activity](23-09-evaluating-project-activity.md)|
 | Sept 28 | [Navigating Large Codebases](28-09-navigating-large-codebases-with-regex.md) |
+| Oct 19 | [More Adventures with Git](19-10-interacting-upstream.md) |
 | Oct 19 | [Resolving Conflicts in Git](19-10-resolving-conflicts.md)|
+| Nov 2 | [Continuous Integration and Deployment](02-11-cicd.md)|
+| Nov 4 | [Release Cycle](04-11-release-cycle.md) |
 | Nov 9   | [Testing and Reviewing Contributions](09-11-testing-reviewing.md) |
+| Nov 23 | [Unit and Integration Testing](23-11-unit-integration-tests.md) |
 
 ## Rubric
 
