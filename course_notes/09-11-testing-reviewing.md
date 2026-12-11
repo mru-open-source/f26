@@ -2,6 +2,8 @@
 
 Code review helps open-source projects catch bugs, maintain quality, and make sure changes fit the project. Reviewers check whether the change works as intended, whether tests cover important cases, and whether the code is clear and maintainable.
 
+Passing automated tests doesn't mean a change is ready. A human reviewer still checks whether the code actually solves the problem well, avoids unnecessary complexity, and follows the project's coding standards, which tests can't fully judge.
+
 ## How reviewers test a change
 
 A reviewer can fetch or check out the pull request's branch and follow the project's setup instructions. They may build or run the application, try the new behaviour, and check whether it works in realistic situations, including edge cases. They can also run relevant tests and, when practical, the project's full test suite. The README or contribution guide should explain the correct setup and test commands, which differ between projects.
@@ -11,6 +13,8 @@ Automated tests are important because they can catch regressions—problems wher
 ## Giving and responding to feedback
 
 Reviewers should check functionality, tests, readability, design, and consistency with the project. Good comments are respectful, specific, and explain the concern. Instead of saying “This code is bad,” a reviewer could ask, “Could we test empty input? This may fail when the list is empty.” The author should respond, make changes when needed, and update the same pull request. If they disagree, they should explain why and discuss it.
+
+A review can end in a few ways: the reviewer can request major revisions, give minor feedback for small fixes, close the contribution if it doesn't fit the project, or accept and merge it.
 
 ## Pros and cons
 
