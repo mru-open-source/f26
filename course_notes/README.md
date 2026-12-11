@@ -47,7 +47,9 @@ When you have chosen to (or are assigned to) review a topic, I will give you the
 | Oct 19 | [Resolving Conflicts in Git](19-10-resolving-conflicts.md)|
 | Nov 2 | [Continuous Integration and Deployment](02-11-cicd.md)|
 | Nov 4 | [Release Cycle](04-11-release-cycle.md) |
+| Nov 9   | [Testing and Reviewing Contributions](09-11-testing-reviewing.md) |
 | Nov 23 | [Unit and Integration Testing](23-11-unit-integration-tests.md) |
+
 ## Rubric
 
 You will be evaluated on the correctness and completeness of your submission according to the following 4-point scale. Both author and reviewer will receive the same score, unless there is a clear and documented effort imbalance.
